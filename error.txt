@@ -1,0 +1,17 @@
+learning_rate=0.01
+iteration=2000
+
+
+1.  layer_dims=[train_set_x.shape[0],1000,500,250,1]    
+    accuracy: 65.55023923444976 %
+    accuracy: 34.0 %
+
+
+
+2.  layer_dims=[train_set_x.shape[0],1]   
+    accuracy: 99.52153110047847 %
+    accuracy: 66.0 %
+
+3 layer_dims=[train_set_x.shape[0],4,1]
+    accuracy: 98.56459330143541 %
+    accuracy: 72.0 %
